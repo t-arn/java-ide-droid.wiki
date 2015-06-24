@@ -1,0 +1,8 @@
+#The logic behind my release numbers
+
+My releases are numbered x.y.z like 0.7.3 <br> 
+What is the logic behind this numbering?
+
+  * x: major release, massiv code restructuring / rewriting
+  * y: feature release, adding new features
+  * z: release contains no new features, only bug fixing and internal task completion
