@@ -37,12 +37,10 @@ By installing the JavaIDEdroidPRO key (or the old JavaIDEdroidPRO 1.x app) addit
 
 JavaIDEdroid supports the VIEW intent for associating BeanShell scripts (.bsh) and the SEND intent to integrate it into other Android apps. 
 
-You can get the latest APK from the <a href="https://play.google.com/store/apps/details?id=ch.tanapro.JavaIDEdroid">Google Play</a>
-<br>The source is available from SVN (http://code.google.com/p/java-ide-droid/source/checkout)
+You can get the latest APK from [Google Play](https://play.google.com/store/apps/details?id=ch.tanapro.JavaIDEdroid)
 
-You can get JavaIDEdroidPRO from <a href="https://play.google.com/store/apps/details?id=ch.tanapro.JavaIDEdroid.PRO">Google Play</a>.
-----
+You can get JavaIDEdroidPRO from [Google Play](https://play.google.com/store/apps/details?id=ch.tanapro.JavaIDEdroid.PRO)
+
 Screenshots of JavaIDEdroid:
-
-[Screenshot 1](http://www.tanapro.ch/products/JavaIDEdroid/10_projectTab_270x480.png)
-[Screenshot 2](http://www.tanapro.ch/products/JavaIDEdroid/50_beanshellTab_270x480.png)
+![](http://www.tanapro.ch/products/JavaIDEdroid/10_projectTab_270x480.png)
+![](http://www.tanapro.ch/products/JavaIDEdroid/50_beanshellTab_270x480.png)
