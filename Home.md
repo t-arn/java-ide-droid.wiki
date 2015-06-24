@@ -41,6 +41,6 @@ You can get the latest APK from [Google Play](https://play.google.com/store/apps
 
 You can get JavaIDEdroidPRO from [Google Play](https://play.google.com/store/apps/details?id=ch.tanapro.JavaIDEdroid.PRO)
 
-Screenshots of JavaIDEdroid:
+Screenshots of JavaIDEdroid:<br>
 ![](http://www.tanapro.ch/products/JavaIDEdroid/10_projectTab_270x480.png)
 ![](http://www.tanapro.ch/products/JavaIDEdroid/50_beanshellTab_270x480.png)
