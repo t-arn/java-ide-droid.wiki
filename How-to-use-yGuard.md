@@ -11,6 +11,6 @@ First, you need to create the yGuard module which includes a bugfix for Android'
  1. Move the created module yguard_2-5-1_androidFix.jar.dex.zip to where you want it, e.g. the JavaIDEdroid_modules/ subdirectory of your development root (which is where I store my modules)
 
 To use yGuard, you need to get Ant running on your Android device, since yGuard is implemented as Ant Custom Task:
- 1. Get the [Ant module](https://github.com/t-arn/java-ide-droid/wiki/How-to-use-JavaRunner)
+ 1. Get the [Ant module](https://github.com/t-arn/java-ide-droid/wiki/How-to-use-Ant)
  1. Open the HelloJava project and edit the build.bsh: Set `bUseYguard=true` at the beginning of the script. Adjust the paths in the script to fit your environment.
  1. Run the build.bsh script. This will create the HelloJava.jar and its obfuscated version HelloJava_obf.jar in the project root directory
